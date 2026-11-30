@@ -70,7 +70,7 @@ def test_end_to_end(tmp_path, monkeypatch):
 
     reg = json.loads(next(out.glob("*.risk_register.json")).read_text())
     assert [r["id"] for r in reg["risks"]] == ["R1"]          # made-up quote was rejected
-    assert reg["rejected_findings"] == ["R2"]
+    assert [r["id"] for r in reg["rejected_findings"]] == ["R2"]
     assert reg["risks"][0]["score"] == 20                      # recomputed, not the model's 999
     assert reg["risks"][0]["rating"] == "High"
     assert reg["risks"][0]["mitigation"]["action"] == "escalate"  # High cannot be accepted
