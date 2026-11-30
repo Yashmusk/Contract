@@ -2,7 +2,7 @@
 name: risk-mitigation
 description: Recommends one action per risk (redline, fallback, escalate or accept) with an owner role and suggested wording, using the fallback playbook. Use after risk scoring.
 metadata:
-  version: "1.0.0"
+  version: "1.1.0"
 ---
 
 # Risk mitigation

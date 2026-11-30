@@ -21,7 +21,8 @@ def _clamp(v, lo=1, hi=5) -> int:
 class RiskAnalystAgent:
     def run(self, parsed: dict, side: str, log: RunLog, feedback: str | None = None) -> dict:
         name = parsed["contract"]
-        base = {"contract_profile": parsed["profile"], "clauses": parsed["clauses"], "our_side": side}
+        base = {"contract_profile": parsed["profile"], "clauses": parsed["clauses"], "our_side": side,
+                "contract_text": parsed["text"]}  # full text: needed to spot conflicts between sections
 
         log.event("risk_analyst", f"{name}: assessing against framework")
         checklist = run_skill("risk-assessment", base, log).get("checklist", [])

@@ -1,0 +1,30 @@
+Neotech Systems Service Contract
+Preamble
+This Service Contract is executed between Neotech Systems, located at 42 Innovation Drive, Austin, TX, USA, 73301, and Quantum IT Solutions Ltd. The contract, signed on July 15, 2025, becomes effective on August 1, 2025, with a start date of August 10, 2025, and remains valid until March 31, 2029. Services will be delivered in UAE and Saudi Arabia, with invoicing timelines of 35 days for UAE and 45 days for Saudi Arabia. The total contract value is AED 6,500,000.00, with payments due within 55 days. The contract delivery location is UAE and Saudi Arabia, and Neotech Systems International Ltd. is the responsible delivery entity.
+Acceptance
+All Services and Deliverables will be deemed accepted if not rejected by Client by providing written notice within ten (10) business days after delivery specifically identifying the manner in which the Services or Deliverables fail to materially comply with their applicable specifications.
+Non-solicitation
+Neither party will solicit, offer work to, employ, or contract with, directly or indirectly, any of the other party’s Personnel during their participation in the Services or during the twelve (12) months after the conclusion of such Services.
+Payment Terms - General
+Client shall make payment in full, without set off or deduction, within 30 days of date of invoice for all fees not subject to a good faith dispute.
+Payment Terms - Term in days
+30 days
+Force Majeure
+Neither Party will be liable for any delays or failures to perform due to causes beyond that Party’s reasonable control (including a force majeure event). Without limiting the foregoing, to the extent Client fails to perform any of its responsibilities described in the Agreement, Accenture shall be excused from failure to perform any affected obligations under the Agreement and, in the event of delay, be entitled to a reasonable extension of time considering the particular circumstances, and a reasonable reimbursement of cost.
+Intellectual Property General
+All software, patents, graphics, photos, designs, trademarks, logos or other artwork and materials provided to Accenture by Client under this Agreement (“Client IP”) are and shall remain the sole and exclusive property of Client or its third party licensors and Client shall
+obtain any relevant consents and licenses necessary for Accenture to use Client IP to perform Services and provide Deliverables under this Agreement.
+Intellectual Property Ownership
+All other intellectual property: (a) of Accenture existing prior to the Services, (b) used in the Services (except Client IP), (c) developed by Accenture, or (d) licensed to Accenture by third parties and used in the Services, and (e) any enhancements or modifications to, or derivative works of, any intellectual property in categories (a)-(d), are the sole and exclusive property of Accenture (“Accenture IP”).
+Indemnity
+In accordance to Clause 1.5 of the Agreement the Parties mutually agree commencing January 1, 2022 instead on September 1, 2021 as specified in the Agreement and on the same January 1 date each year during the SOW Term, the Application Development Rate Card shall be subject to adjustment for COLA utilizing the adjustment factors and mechanism as provided for COLA adjustments in Schedule 5 of the Agreement.
+Limitation of Liability
+Each party (the “Indemnifying Party”) will indemnify and defend the other party, its parents, subsidiaries, affiliates, successors, and their directors, officers, employees, agents and representatives (collectively the “Indemnified Parties”), from and against any and all third party claims, demands, lawsuits, judgments, fines, and penalties (including interest thereon and court costs) caused by a claim that any Deliverable (in which case, Accenture is the Indemnifying Party) or Client IP (in which case, Client is the Indemnifying Party) provided pursuant to this Agreement (collectively, “Indemnified Claims”), (i) infringes a third party’s copyright, trademark or U.S. patent existing as of the date of delivery of such Deliverable or Client IP, or (ii) misappropriates a third-party’s trade secrets.
+Confidentiality
+Background Checks. Prior to assigning any of its Personnel to positions in which they will, or Vendor reasonably expects them to, have access to Client Sensitive data, Vendor will conduct background checks on such Personnel as set forth in this Arrangement, except where expressly prohibited by law. For the purposes of these ISRs, “Personnel” means Vendor’s employees, independent contractors, and subcontractors.
+Termination
+The receiving Party agrees that Confidential Information may only be used for the purposes set out in the Agreement and that it will protect Confidential Information in the same manner that it protects its own similar confidential information, but in no event using less than a reasonable standard of care.
+Delivery Location
+TERMINATION Either Party may, upon giving 30 days written notice, terminate a SOW for convenience, or material breach unless the Party receiving the notice cures such breach within the 30 day period.
+Non-compete
+The parties agree that Supplier will render the services under this Service Agreement from Client premises in Sao Paulo and Manaus, Brazil or Accenture premises as applicable. For resources that need to work onsite at client's Manaus premises, client will provide all necessary infrastructure (such as notebooks and telephony) for the Supplier team.
