@@ -1,0 +1,29 @@
+name: skills-ci
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+jobs:
+  validate-scan-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+
+      - name: Validate SKILL.md format
+        run: python scripts/validate_skills.py
+
+      # TODO(Day 2): add the Cisco Skill Scanner step here and make it fail the
+      # build on findings. Follow the install and usage instructions in the
+      # scanner's README (linked from the case study references). The exact
+      # command is intentionally not guessed here.
+      - name: Skill scanner (Cisco)
+        run: echo "TODO - replace with the real Cisco Skill Scanner command"
+
+      - name: Unit tests (offline, stub LLM)
+        run: python -m pytest -q tests
