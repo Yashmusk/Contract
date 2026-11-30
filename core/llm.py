@@ -7,6 +7,25 @@ from __future__ import annotations
 
 import json
 import os
+from pathlib import Path
+
+
+def _load_env() -> None:
+    """Read KEY=VALUE lines from the project's .env (never committed). Real env vars win."""
+    env = Path(__file__).resolve().parent.parent / ".env"
+    if not env.exists():
+        return
+    for line in env.read_text(encoding="utf-8-sig").splitlines():
+        line = line.strip()
+        if not line or line.startswith("#") or "=" not in line:
+            continue
+        k, v = line.split("=", 1)
+        v = v.strip().strip('"').strip("'")
+        if v:
+            os.environ.setdefault(k.strip(), v)
+
+
+_load_env()
 
 PROVIDER = os.environ.get("CRA_PROVIDER") or ("groq" if os.environ.get("GROQ_API_KEY") else "anthropic")
 DEFAULT_MODELS = {
