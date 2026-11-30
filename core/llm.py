@@ -1,15 +1,35 @@
-"""Thin LLM wrapper. Swap this file to change provider; nothing else depends on it."""
+"""Thin LLM wrapper. Swap this file to change provider; nothing else depends on it.
+
+Pick the provider with CRA_PROVIDER (default: groq if GROQ_API_KEY is set,
+otherwise anthropic). Override the model with CRA_MODEL.
+"""
 from __future__ import annotations
 
 import json
 import os
-import re
 
-MODEL = os.environ.get("CRA_MODEL", "claude-sonnet-5-5")
+PROVIDER = os.environ.get("CRA_PROVIDER") or ("groq" if os.environ.get("GROQ_API_KEY") else "anthropic")
+DEFAULT_MODELS = {
+    "groq": "llama-3.3-70b-versatile",  # check the Groq console for currently available models
+    "anthropic": "claude-sonnet-5-5",
+}
+MODEL = os.environ.get("CRA_MODEL", DEFAULT_MODELS[PROVIDER])
 
 
 def complete(system: str, user: str, max_tokens: int = 8000) -> str:
-    import anthropic  # imported lazily so tests can run without it
+    if PROVIDER == "groq":
+        from groq import Groq  # imported lazily so tests run without it
+
+        client = Groq()  # reads GROQ_API_KEY from the environment
+        resp = client.chat.completions.create(
+            model=MODEL,
+            max_tokens=max_tokens,
+            temperature=0,
+            messages=[{"role": "system", "content": system}, {"role": "user", "content": user}],
+        )
+        return resp.choices[0].message.content or ""
+
+    import anthropic
 
     client = anthropic.Anthropic()  # reads ANTHROPIC_API_KEY from the environment
     msg = client.messages.create(
